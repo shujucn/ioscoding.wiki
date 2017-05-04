@@ -77,28 +77,28 @@ DELETE 查询用于删除表中已有的记录。可以使用带有 WHERE 子句
  - 下划线 （_）
 百分号（%）代表零个、一个或多个数字或字符。下划线（_）代表一个单一的数字或字符。这些符号可以被组合使用。
 
-    SELECT FROM table_name
-    WHERE column LIKE 'XXXX%'
+`    SELECT FROM table_name`
+    `WHERE column LIKE 'XXXX%'`
     
-    or 
+    `or `
     
-    SELECT FROM table_name
-    WHERE column LIKE '%XXXX%'
+    `SELECT FROM table_name`
+    `WHERE column LIKE '%XXXX%'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column LIKE 'XXXX_'
+    `SELECT FROM table_name`
+    `WHERE column LIKE 'XXXX_'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column LIKE '_XXXX'
+    `SELECT FROM table_name`
+    `WHERE column LIKE '_XXXX'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column LIKE '_XXXX_'
+    `SELECT FROM table_name`
+    `WHERE column LIKE '_XXXX_'`
 
 例如：
 |语句|	描述|
@@ -120,33 +120,33 @@ GLOB 运算符是用来匹配通配符指定模式的文本值。如果搜索表
 星号（*）代表零个、一个或多个数字或字符。问号（?）代表一个单一的数字或字符。这些符号可以被组合使用。
 * 和 ? 的基本语法如下：
 
-    SELECT FROM table_name
-    WHERE column GLOB 'XXXX*'
+`    SELECT FROM table_name`
+    `WHERE column GLOB 'XXXX*'`
     
-    or 
+    `or `
     
-    SELECT FROM table_name
-    WHERE column GLOB '*XXXX*'
+    `SELECT FROM table_name`
+    `WHERE column GLOB '*XXXX*'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column GLOB 'XXXX?'
+    `SELECT FROM table_name`
+    `WHERE column GLOB 'XXXX?'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column GLOB '?XXXX'
+    `SELECT FROM table_name`
+    `WHERE column GLOB '?XXXX'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column GLOB '?XXXX?'
+    `SELECT FROM table_name`
+    `WHERE column GLOB '?XXXX?'`
     
-    or
+    `or`
     
-    SELECT FROM table_name
-    WHERE column GLOB '????'
+    `SELECT FROM table_name`
+    `WHERE column GLOB '????'`
 
 您可以使用 AND 或 OR 运算符来结合 N 个数量的条件。在这里，XXXX 可以是任何数字或字符串值。
 实例。
@@ -164,45 +164,45 @@ GLOB 运算符是用来匹配通配符指定模式的文本值。如果搜索表
 ## LIMIT 
 LIMIT 子句用于限制由 SELECT 语句返回的数据数量
 
-    ELECT column1, column2, columnN 
-    FROM table_name
-    LIMIT [no of rows]
+`    ELECT column1, column2, columnN `
+    `FROM table_name`
+    `LIMIT [no of rows]`
     
 ## ORDER BY 
 ORDER BY子句是用来基于一个或多个列按升序或降序顺序排列数据.
 
-    SELECT column-list 
-    FROM table_name 
-    [WHERE condition] 
-    [ORDER BY column1, column2, .. columnN] [ASC | DESC];
+`    SELECT column-list `
+    `FROM table_name `
+    `[WHERE condition] `
+    `[ORDER BY column1, column2, .. columnN] [ASC | DESC];`
 
 ## GROUP BY
 GROUP BY 子句用于与 SELECT 语句一起使用，来对相同的数据进行分组。
 在 SELECT 语句中，GROUP BY 子句放在 WHERE 子句之后，放在 ORDER BY 子句之前。
 
-    SELECT column-list
-    FROM table_name
-    WHERE [ conditions ]
-    GROUP BY column1, column2....columnN
-    ORDER BY column1, column2....columnN
+`    SELECT column-list`
+    `FROM table_name`
+    `WHERE [ conditions ]`
+    `GROUP BY column1, column2....columnN`
+    `ORDER BY column1, column2....columnN`
     
 ## HAVING
 HAVING 子句允许指定条件来过滤将出现在最终结果中的分组结果。
 WHERE 子句在所选列上设置条件，而 HAVING 子句则在由 GROUP BY 子句创建的分组上设置条件。
 下面是 HAVING 子句在 SELECT 查询中的位置：
 
-    SELECT
-    FROM
-    WHERE
-    GROUP BY
-    HAVING
-    ORDER BY
+`    SELECT`
+    `FROM`
+    `WHERE`
+    `GROUP BY`
+    `HAVING`
+    `ORDER BY`
 
 在一个查询中，HAVING 子句必须放在 GROUP BY 子句之后，必须放在 ORDER BY 子句之前。下面是包含 HAVING 子句的 SELECT 语句的语法：
 
-    SELECT column1, column2
-    FROM table1, table2
-    WHERE [ conditions ]
-    GROUP BY column1, column2
-    HAVING [ conditions ]
-    ORDER BY column1, column2
+   ` SELECT column1, column2`
+    `FROM table1, table2`
+    `WHERE [ conditions ]`
+    `GROUP BY column1, column2`
+    `HAVING [ conditions ]`
+    `ORDER BY column1, column2`
