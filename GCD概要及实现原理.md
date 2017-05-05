@@ -182,7 +182,6 @@ DISPATCH_SOURCE_TYPE_WRITE	可写入文件映像
 ```
 与上面代码非常相似的代码，使用在了Core Foundation框架的用于异步网络的API CFSocket中。因为Foundation框架的异步网络API是通过CFSocket实现的，所以可享受到仅使用Foundation框架的Dispatch Source(即GCD)带来的好处。
 
-最后展示一个使用DISPATCH_SOURCE_TYPE_TIMER的定时器的🌰。在网络编程的通信超时等情况下可使用该🌰。
 
 
 
